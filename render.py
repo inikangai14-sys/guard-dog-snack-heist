@@ -145,7 +145,7 @@ capsule((392, 782), (424, 894), 80, GOLD_D, INK, 6)
 ell(368, 882, 496, 928, c("#e8c491"), INK, 6)
 # diagonal body: hindquarters low-left, shoulders up at the counter
 capsule((250, 742), (688, 452), 272, GOLD, INK, 8)
-ell(452, 668, 612, 764, c("#f0b968", 130))                # soft side light
+ell(452, 640, 596, 724, c("#f0b968", 130))                # soft side light
 for fx, fy in [(330, 596), (420, 540), (512, 484), (600, 432)]:
     poly([(fx, fy), (fx + 34, fy - 16), (fx + 12, fy + 14)], c("#c97f33", 180))
 # near rear leg drawn over the body so the ramp clearly stands on legs
